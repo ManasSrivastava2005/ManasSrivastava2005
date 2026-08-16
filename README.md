@@ -125,14 +125,6 @@ I'm particularly interested in opportunities involving:
 
 ---
 
-## 📊 GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ManasSrivastava2005&show_icons=true&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ManasSrivastava2005&layout=compact&hide_border=true)
-
----
-
 ## 📫 Connect With Me
 
 - GitHub: [@ManasSrivastava2005](https://github.com/ManasSrivastava2005)
